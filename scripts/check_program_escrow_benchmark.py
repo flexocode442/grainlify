@@ -8,6 +8,8 @@ import sys
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def fail(message: str) -> int:
     print(f"benchmark gate failed: {message}")
     return 1
